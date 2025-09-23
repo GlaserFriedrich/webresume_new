@@ -1,0 +1,13 @@
+{
+  "folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../webresume"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "webresume_new"
+	}
+}
