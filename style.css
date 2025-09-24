@@ -158,10 +158,10 @@ img{
 
 /* Projects*/
 
-.ref_item{
+.projects_item{
   margin-top: 2rem;
 }
-.ref_name{
+.project_name{
   font-size: 1.6rem;
   font-weight: 700;
 }
