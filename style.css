@@ -83,7 +83,7 @@ img{
   margin-bottom: 2rem;
 }
 .group-1,
-.group-2
+.group-2,
 .group-3,
 .group-4{
   display: flex;
@@ -147,15 +147,16 @@ img{
   }
 }
 
-/*Expertise*/
+/*Skills,languages*/
 
-.skill_list{
+.skill_list,
+.languages{
   margin-top: 1rem;
   margin-left: 2rem;
   line-height: 2;
 }
 
-/* reference*/
+/* Projects*/
 
 .ref_item{
   margin-top: 2rem;
@@ -168,12 +169,6 @@ img{
 /*educatiion*/
 
 .edu_item{
-  margin-top: 2rem;
-}
-
-/*certification*/
-
-.certification_item{
   margin-top: 2rem;
 }
 
